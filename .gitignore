@@ -1,0 +1,26 @@
+# build output
+build/
+build-*/
+*.o
+*.obj
+*.a
+*.so
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# local models, prompts, logs
+models/
+*.gguf
+*.safetensors
+*.i32
+*.log
+*.sock
+
+# editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
