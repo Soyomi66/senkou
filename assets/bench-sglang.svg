@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Senkou vs SGLang benchmark</title>
+<desc id="d">Qwen4-35B-A3B NVFP4 on DGX Spark. Single stream Japanese 100.1 vs 35.6 tok/s, code 139.4 vs 49.9; aggregate 4/8/16 concurrent 186.9/283.7/389.4 vs 123.1/206.3/326.7 tok/s; TTFT 128K/256K/512K 28.63/60.33/125.98 s vs 31.81/69.83/162.12 s; 1M tokens 276.76 s, SGLang out of memory at about 560K.</desc>
+<rect x="0.5" y="0.5" width="959" height="409" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="28.0" y="42.0" font-size="22" fill="#e6edf3" text-anchor="start" font-weight="bold">Senkou vs SGLang</text>
+<text x="28.0" y="66.0" font-size="13" fill="#9da7b3" text-anchor="start" font-weight="normal">Qwen4-35B-A3B, same RadixArk NVFP4 weights, one DGX Spark (GB10), HTTP, greedy, thinking off</text>
+<rect x="700.0" y="30.0" width="14.0" height="14.0" rx="3" fill="#f7b500"/>
+<text x="720.0" y="42.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="normal">Senkou (std + DFlash2)</text>
+<rect x="700.0" y="52.0" width="14.0" height="14.0" rx="3" fill="#6e7681"/>
+<text x="720.0" y="64.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="normal">SGLang 0.5.24.dev1 (MTP)</text>
+<rect x="28.0" y="98" width="286" height="290" rx="10" fill="#161b22" stroke="#21262d"/>
+<text x="44.0" y="124.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="bold">Single stream</text>
+<text x="44.0" y="143.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">decode tok/s, higher is better</text>
+<text x="44.0" y="209.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">Japanese</text>
+<rect x="122.0" y="192.0" width="71.3" height="20.0" rx="3" fill="#f7b500"/>
+<text x="199.3" y="207.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">100.1</text>
+<rect x="122.0" y="216.0" width="25.4" height="20.0" rx="3" fill="#6e7681"/>
+<text x="153.4" y="231.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">35.6</text>
+<text x="44.0" y="232.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">2.81×</text>
+<text x="44.0" y="317.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">Code</text>
+<rect x="122.0" y="300.0" width="99.3" height="20.0" rx="3" fill="#f7b500"/>
+<text x="227.3" y="315.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">139.4</text>
+<rect x="122.0" y="324.0" width="35.6" height="20.0" rx="3" fill="#6e7681"/>
+<text x="163.6" y="339.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">49.9</text>
+<text x="44.0" y="340.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">2.79×</text>
+<rect x="336.0" y="98" width="286" height="290" rx="10" fill="#161b22" stroke="#21262d"/>
+<text x="352.0" y="124.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="bold">Concurrent requests</text>
+<text x="352.0" y="143.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">aggregate tok/s, higher is better</text>
+<text x="352.0" y="191.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">4 req</text>
+<rect x="430.0" y="174.0" width="50.7" height="20.0" rx="3" fill="#f7b500"/>
+<text x="486.7" y="189.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">186.9</text>
+<rect x="430.0" y="198.0" width="33.4" height="20.0" rx="3" fill="#6e7681"/>
+<text x="469.4" y="213.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">123.1</text>
+<text x="352.0" y="214.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">1.52×</text>
+<text x="352.0" y="263.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">8 req</text>
+<rect x="430.0" y="246.0" width="77.0" height="20.0" rx="3" fill="#f7b500"/>
+<text x="513.0" y="261.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">283.7</text>
+<rect x="430.0" y="270.0" width="56.0" height="20.0" rx="3" fill="#6e7681"/>
+<text x="492.0" y="285.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">206.3</text>
+<text x="352.0" y="286.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">1.38×</text>
+<text x="352.0" y="335.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">16 req</text>
+<rect x="430.0" y="318.0" width="105.7" height="20.0" rx="3" fill="#f7b500"/>
+<text x="541.7" y="333.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">389.4</text>
+<rect x="430.0" y="342.0" width="88.7" height="20.0" rx="3" fill="#6e7681"/>
+<text x="524.7" y="357.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">326.7</text>
+<text x="352.0" y="358.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">1.19×</text>
+<rect x="644.0" y="98" width="286" height="290" rx="10" fill="#161b22" stroke="#21262d"/>
+<text x="660.0" y="124.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="bold">Long-context TTFT</text>
+<text x="660.0" y="143.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">seconds, lower is better</text>
+<text x="660.0" y="182.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">128K</text>
+<rect x="738.0" y="165.0" width="10.9" height="20.0" rx="3" fill="#f7b500"/>
+<text x="754.9" y="180.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">28.63 s</text>
+<rect x="738.0" y="189.0" width="12.1" height="20.0" rx="3" fill="#6e7681"/>
+<text x="756.1" y="204.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">31.81 s</text>
+<text x="660.0" y="205.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">1.11×</text>
+<text x="660.0" y="236.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">256K</text>
+<rect x="738.0" y="219.0" width="22.9" height="20.0" rx="3" fill="#f7b500"/>
+<text x="766.9" y="234.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">60.33 s</text>
+<rect x="738.0" y="243.0" width="26.5" height="20.0" rx="3" fill="#6e7681"/>
+<text x="770.5" y="258.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">69.83 s</text>
+<text x="660.0" y="259.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">1.16×</text>
+<text x="660.0" y="290.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">512K</text>
+<rect x="738.0" y="273.0" width="47.9" height="20.0" rx="3" fill="#f7b500"/>
+<text x="791.9" y="288.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">125.98 s</text>
+<rect x="738.0" y="297.0" width="61.6" height="20.0" rx="3" fill="#6e7681"/>
+<text x="805.6" y="312.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">162.12 s</text>
+<text x="660.0" y="313.0" font-size="13" fill="#f7b500" text-anchor="start" font-weight="bold">1.29×</text>
+<text x="660.0" y="344.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="bold">1M</text>
+<rect x="738.0" y="327.0" width="105.2" height="20.0" rx="3" fill="#f7b500"/>
+<text x="849.2" y="342.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">276.76 s</text>
+<rect x="738.0" y="351.0" width="158.0" height="20.0" rx="3" fill="none" stroke="#6e7681" stroke-dasharray="4 3"/>
+<text x="746.0" y="366.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">SGLang: OOM at ~560K</text>
+</svg>

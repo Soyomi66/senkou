@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="468" viewBox="0 0 960 468" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Five weight sets of Qwen4-35B-A3B</title>
+<desc id="d">CLI std + DFlash2 decode tok/s Japanese/code: NVFP4 87.0/110.1, FP8 75.3/110.6, BF16 44.0/60.3, UD-IQ4_XS 99.6/157.4, UD-Q5_K_M 83.5/134.9. GPU weights std: 21.6, 35.5, 64.6, 19.4, 25.3 GiB. Non-BF16-argmax tokens per 1k: 121.4, 71.7, 59.1, 119.9, 84.2.</desc>
+<rect x="0.5" y="0.5" width="959" height="467" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="28.0" y="42.0" font-size="22" fill="#e6edf3" text-anchor="start" font-weight="bold">Five weight sets of Qwen4-35B-A3B</text>
+<text x="28.0" y="66.0" font-size="13" fill="#9da7b3" text-anchor="start" font-weight="normal">Senkou --preset std --dflash2, one DGX Spark (GB10), CLI, 256 tokens, greedy, thinking off</text>
+<rect x="740.0" y="30.0" width="14.0" height="14.0" rx="3" fill="#f7b500"/>
+<text x="760.0" y="42.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="normal">Japanese prose</text>
+<rect x="740.0" y="52.0" width="14.0" height="14.0" rx="3" fill="#58a6ff"/>
+<text x="760.0" y="64.0" font-size="13" fill="#e6edf3" text-anchor="start" font-weight="normal">Code</text>
+<text x="208.0" y="108.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="bold">Decode speed</text>
+<text x="208.0" y="126.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">tok/s, higher is better</text>
+<text x="522.0" y="108.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="bold">GPU weights (std)</text>
+<text x="522.0" y="126.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">GiB, lower is better</text>
+<text x="746.0" y="108.0" font-size="15" fill="#e6edf3" text-anchor="start" font-weight="bold">Not BF16 argmax</text>
+<text x="746.0" y="126.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">per 1k tokens, lower is better</text>
+<rect x="16" y="142.0" width="928" height="52" rx="8" fill="#161b22"/>
+<text x="28.0" y="166.0" font-size="14" fill="#e6edf3" text-anchor="start" font-weight="bold">RadixArk NVFP4</text>
+<text x="28.0" y="184.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">HF safetensors</text>
+<rect x="208.0" y="150.0" width="125.1" height="16.0" rx="3" fill="#f7b500"/>
+<text x="339.1" y="163.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">87.0</text>
+<rect x="208.0" y="172.0" width="158.3" height="16.0" rx="3" fill="#58a6ff"/>
+<text x="372.3" y="185.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">110.1</text>
+<rect x="522.0" y="158.0" width="37.0" height="20.0" rx="3" fill="#8b949e"/>
+<text x="565.0" y="173.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">21.6 GiB</text>
+<rect x="746.0" y="158.0" width="112.1" height="20.0" rx="3" fill="#8b949e"/>
+<text x="864.1" y="173.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">121.4</text>
+<text x="28.0" y="218.0" font-size="14" fill="#e6edf3" text-anchor="start" font-weight="bold">Official FP8</text>
+<text x="28.0" y="236.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">HF safetensors</text>
+<rect x="208.0" y="202.0" width="108.2" height="16.0" rx="3" fill="#f7b500"/>
+<text x="322.2" y="215.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">75.3</text>
+<rect x="208.0" y="224.0" width="159.0" height="16.0" rx="3" fill="#58a6ff"/>
+<text x="373.0" y="237.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">110.6</text>
+<rect x="522.0" y="210.0" width="60.9" height="20.0" rx="3" fill="#8b949e"/>
+<text x="588.9" y="225.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">35.5 GiB</text>
+<rect x="746.0" y="210.0" width="66.2" height="20.0" rx="3" fill="#8b949e"/>
+<text x="818.2" y="225.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">71.7</text>
+<rect x="16" y="246.0" width="928" height="52" rx="8" fill="#161b22"/>
+<text x="28.0" y="270.0" font-size="14" fill="#e6edf3" text-anchor="start" font-weight="bold">Official BF16</text>
+<text x="28.0" y="288.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">HF safetensors</text>
+<rect x="208.0" y="254.0" width="63.3" height="16.0" rx="3" fill="#f7b500"/>
+<text x="277.2" y="267.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">44.0</text>
+<rect x="208.0" y="276.0" width="86.7" height="16.0" rx="3" fill="#58a6ff"/>
+<text x="300.7" y="289.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">60.3</text>
+<rect x="522.0" y="262.0" width="110.7" height="20.0" rx="3" fill="#8b949e"/>
+<text x="638.7" y="277.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">64.6 GiB</text>
+<rect x="746.0" y="262.0" width="54.6" height="20.0" rx="3" fill="#8b949e"/>
+<text x="806.6" y="277.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">59.1</text>
+<text x="28.0" y="322.0" font-size="14" fill="#e6edf3" text-anchor="start" font-weight="bold">Unsloth UD-IQ4_XS</text>
+<text x="28.0" y="340.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">GGUF</text>
+<rect x="208.0" y="306.0" width="143.2" height="16.0" rx="3" fill="#f7b500"/>
+<text x="357.2" y="319.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">99.6</text>
+<rect x="208.0" y="328.0" width="226.3" height="16.0" rx="3" fill="#58a6ff"/>
+<text x="440.3" y="341.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">157.4</text>
+<rect x="522.0" y="314.0" width="33.3" height="20.0" rx="3" fill="#8b949e"/>
+<text x="561.3" y="329.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">19.4 GiB</text>
+<rect x="746.0" y="314.0" width="110.7" height="20.0" rx="3" fill="#8b949e"/>
+<text x="862.7" y="329.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">119.9</text>
+<rect x="16" y="350.0" width="928" height="52" rx="8" fill="#161b22"/>
+<text x="28.0" y="374.0" font-size="14" fill="#e6edf3" text-anchor="start" font-weight="bold">Unsloth UD-Q5_K_M</text>
+<text x="28.0" y="392.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">GGUF</text>
+<rect x="208.0" y="358.0" width="120.0" height="16.0" rx="3" fill="#f7b500"/>
+<text x="334.0" y="371.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">83.5</text>
+<rect x="208.0" y="380.0" width="193.9" height="16.0" rx="3" fill="#58a6ff"/>
+<text x="407.9" y="393.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">134.9</text>
+<rect x="522.0" y="366.0" width="43.4" height="20.0" rx="3" fill="#8b949e"/>
+<text x="571.4" y="381.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">25.3 GiB</text>
+<rect x="746.0" y="366.0" width="77.7" height="20.0" rx="3" fill="#8b949e"/>
+<text x="829.7" y="381.0" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="bold">84.2</text>
+<text x="28.0" y="434.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">Accuracy: text generated with --preset std --dflash2 (15 Japanese prompts × up to 1024 tokens) is teacher-forced through the official BF16</text>
+<text x="28.0" y="452.0" font-size="12" fill="#9da7b3" text-anchor="start" font-weight="normal">weights in --preset exact. The BF16 row is also generated with --preset std, so it is not zero.</text>
+</svg>
